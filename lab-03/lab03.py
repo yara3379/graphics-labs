@@ -2,6 +2,9 @@
 import argparse
 from pathlib import Path
 from PIL import ImageDraw
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lab-02"))
 from lab02 import HEIGHT, read_points, render
 
 
