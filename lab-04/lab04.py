@@ -5,6 +5,9 @@ from pathlib import Path
 import numpy as np
 from scipy import ndimage
 from PIL import Image, ImageDraw
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lab-02"))
 from lab02 import HEIGHT, WIDTH, read_points
 
 
